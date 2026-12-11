@@ -1,4 +1,20 @@
-2026-12-11T05:15:21.810Z
+2026-12-11T22:50:28.797Z
+[Toulouse] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/midi-pyrenees-languedoc-roussillon/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE> 508 Resource Limit Is Reached</TITLE>
+</HEAD><BODY>
+<H1>Resource Limit Is Reached</H1>
+The website is temporarily unable to service your request as it exceeded resource limit.
+Please try again later.
+</BODY></HTML>
+
+    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
+    at async Promise.all (index 3)
+    at async /home/runner/work/concerts/concerts/index.js:973:21
+
 [Toulouse] Noiser: Error: HTTP 404 for https://www.noiser.fr/programmation — body: <!doctype html><html lang="fr"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><link id="favicon" rel="icon" href="/favicon-noiser.png"/><link href="https://api.mapbox.com/mapbox-gl-js/v2.14.1/mapbox-gl.css" rel="stylesheet"/><title>noiser.fr</title><
     at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
@@ -30,6 +46,38 @@
     at async Promise.all (index 4)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
+[Rennes] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/bretagne/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE> 508 Resource Limit Is Reached</TITLE>
+</HEAD><BODY>
+<H1>Resource Limit Is Reached</H1>
+The website is temporarily unable to service your request as it exceeded resource limit.
+Please try again later.
+</BODY></HTML>
+
+    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
+    at async Promise.all (index 1)
+    at async /home/runner/work/concerts/concerts/index.js:973:21
+
+[Lorient] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/bretagne/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE> 508 Resource Limit Is Reached</TITLE>
+</HEAD><BODY>
+<H1>Resource Limit Is Reached</H1>
+The website is temporarily unable to service your request as it exceeded resource limit.
+Please try again later.
+</BODY></HTML>
+
+    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
+    at async Promise.all (index 1)
+    at async /home/runner/work/concerts/concerts/index.js:973:21
+
 [Lorient] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261207123941id_/https://bretagne.concerts-metal.com/ — body: <!doctype html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>429 Too Many Requests</title></head>
@@ -40,6 +88,22 @@
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
     at async fetchConcertsMetalArchive (/home/runner/work/concerts/concerts/index.js:527:16)
     at async Promise.all (index 4)
+    at async /home/runner/work/concerts/concerts/index.js:973:21
+
+[Montauban] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/midi-pyrenees-languedoc-roussillon/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE> 508 Resource Limit Is Reached</TITLE>
+</HEAD><BODY>
+<H1>Resource Limit Is Reached</H1>
+The website is temporarily unable to service your request as it exceeded resource limit.
+Please try again later.
+</BODY></HTML>
+
+    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
+    at async Promise.all (index 1)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
 [Montauban] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261130125525id_/https://toulouse.concerts-metal.com/ — body: <!doctype html>
