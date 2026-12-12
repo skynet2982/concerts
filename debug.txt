@@ -1,4 +1,4 @@
-2026-12-11T22:50:28.797Z
+2026-12-12T12:07:13.308Z
 [Toulouse] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/midi-pyrenees-languedoc-roussillon/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
 <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
 <HTML><HEAD>
@@ -34,18 +34,6 @@ Please try again later.
     at async Promise.all (index 9)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
-[Rennes] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261207123941id_/https://bretagne.concerts-metal.com/ — body: <!doctype html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>429 Too Many Requests</title></head>
-<body style="font-family: sans-serif; max-width: 40em; margin: 2em auto; padding: 0 1em; line-height: 1.5">
-<h1>Too many requests</h1>
-<p
-    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchConcertsMetalArchive (/home/runner/work/concerts/concerts/index.js:527:16)
-    at async Promise.all (index 4)
-    at async /home/runner/work/concerts/concerts/index.js:973:21
-
 [Rennes] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/bretagne/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
 <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
 <HTML><HEAD>
@@ -60,6 +48,18 @@ Please try again later.
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
     at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
     at async Promise.all (index 1)
+    at async /home/runner/work/concerts/concerts/index.js:973:21
+
+[Rennes] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261207123941id_/https://bretagne.concerts-metal.com/ — body: <!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>429 Too Many Requests</title></head>
+<body style="font-family: sans-serif; max-width: 40em; margin: 2em auto; padding: 0 1em; line-height: 1.5">
+<h1>Too many requests</h1>
+<p
+    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async fetchConcertsMetalArchive (/home/runner/work/concerts/concerts/index.js:527:16)
+    at async Promise.all (index 4)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
 [Lorient] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/bretagne/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
@@ -88,22 +88,6 @@ Please try again later.
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
     at async fetchConcertsMetalArchive (/home/runner/work/concerts/concerts/index.js:527:16)
     at async Promise.all (index 4)
-    at async /home/runner/work/concerts/concerts/index.js:973:21
-
-[Montauban] ConcertAndCo.com: Error: HTTP 508 for https://www.concertandco.com/region-style/midi-pyrenees-languedoc-roussillon/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: 
-<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<HTML><HEAD>
-<TITLE> 508 Resource Limit Is Reached</TITLE>
-</HEAD><BODY>
-<H1>Resource Limit Is Reached</H1>
-The website is temporarily unable to service your request as it exceeded resource limit.
-Please try again later.
-</BODY></HTML>
-
-    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
-    at async Promise.all (index 1)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
 [Montauban] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261130125525id_/https://toulouse.concerts-metal.com/ — body: <!doctype html>
