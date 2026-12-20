@@ -1,9 +1,9 @@
-2026-12-20T11:37:21.765Z
-[Toulouse] ConcertAndCo.com: Error: HTTP 503 for https://www.concertandco.com/region-style/midi-pyrenees-languedoc-roussillon/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: <!DOCTYPE HTML><html lang="en-US"><head> <meta charset="UTF-8" /> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /> <meta name="robots" content="noindex, nofollow" /> <meta name="viewport" content="width=device-widt
+2026-12-20T16:48:04.099Z
+[Toulouse] Noiser: Error: HTTP 404 for https://www.noiser.fr/programmation — body: <!doctype html><html lang="fr"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><link id="favicon" rel="icon" href="/favicon-noiser.png"/><link href="https://api.mapbox.com/mapbox-gl-js/v2.14.1/mapbox-gl.css" rel="stylesheet"/><title>noiser.fr</title><
     at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
-    at async Promise.all (index 3)
+    at async fetchNoiser (/home/runner/work/concerts/concerts/index.js:660:16)
+    at async Promise.all (index 4)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
 [Toulouse] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261214183022id_/https://toulouse.concerts-metal.com/ — body: <!doctype html>
@@ -18,18 +18,12 @@
     at async Promise.all (index 9)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
-[Toulouse] Noiser: Error: HTTP 404 for https://www.noiser.fr/programmation — body: <!doctype html><html lang="fr"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><link id="favicon" rel="icon" href="/favicon-noiser.png"/><link href="https://api.mapbox.com/mapbox-gl-js/v2.14.1/mapbox-gl.css" rel="stylesheet"/><title>noiser.fr</title><
-    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
+[Toulouse] Zénith Toulouse Métropole: TypeError: fetch failed
+    at node:internal/deps/undici/undici:15503:13
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchNoiser (/home/runner/work/concerts/concerts/index.js:660:16)
-    at async Promise.all (index 4)
-    at async /home/runner/work/concerts/concerts/index.js:973:21
-
-[Rennes] ConcertAndCo.com: Error: HTTP 503 for https://www.concertandco.com/region-style/bretagne/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: <!DOCTYPE HTML><html lang="en-US"><head> <meta charset="UTF-8" /> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /> <meta name="robots" content="noindex, nofollow" /> <meta name="viewport" content="width=device-widt
-    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
-    at async Promise.all (index 1)
+    at async fetchText (/home/runner/work/concerts/concerts/index.js:71:15)
+    at async fetchZenith (/home/runner/work/concerts/concerts/index.js:544:16)
+    at async Promise.all (index 6)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
 [Rennes] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261214183100id_/https://bretagne.concerts-metal.com/ — body: <!doctype html>
@@ -44,13 +38,6 @@
     at async Promise.all (index 4)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
-[Lorient] ConcertAndCo.com: Error: HTTP 503 for https://www.concertandco.com/region-style/bretagne/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: <!DOCTYPE HTML><html lang="en-US"><head> <meta charset="UTF-8" /> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /> <meta name="robots" content="noindex, nofollow" /> <meta name="viewport" content="width=device-widt
-    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
-    at async Promise.all (index 1)
-    at async /home/runner/work/concerts/concerts/index.js:973:21
-
 [Lorient] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261214183100id_/https://bretagne.concerts-metal.com/ — body: <!doctype html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>429 Too Many Requests</title></head>
@@ -61,13 +48,6 @@
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
     at async fetchConcertsMetalArchive (/home/runner/work/concerts/concerts/index.js:527:16)
     at async Promise.all (index 4)
-    at async /home/runner/work/concerts/concerts/index.js:973:21
-
-[Montauban] ConcertAndCo.com: Error: HTTP 503 for https://www.concertandco.com/region-style/midi-pyrenees-languedoc-roussillon/metal-hardcore-hard-rock/billet-concert-2-MID.htm — body: <!DOCTYPE HTML><html lang="en-US"><head> <meta charset="UTF-8" /> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> <meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1" /> <meta name="robots" content="noindex, nofollow" /> <meta name="viewport" content="width=device-widt
-    at fetchText (/home/runner/work/concerts/concerts/index.js:77:11)
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchConcertAndCo (/home/runner/work/concerts/concerts/index.js:282:16)
-    at async Promise.all (index 1)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
 [Montauban] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261214183022id_/https://toulouse.concerts-metal.com/ — body: <!doctype html>
