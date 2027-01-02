@@ -1,4 +1,4 @@
-2027-01-01T18:43:18.144Z
+2027-01-02T00:27:44.806Z
 [Toulouse] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261221100317id_/https://toulouse.concerts-metal.com/ — body: <!doctype html>
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>429 Too Many Requests</title></head>
@@ -16,14 +16,6 @@
     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
     at async fetchNoiser (/home/runner/work/concerts/concerts/index.js:660:16)
     at async Promise.all (index 4)
-    at async /home/runner/work/concerts/concerts/index.js:973:21
-
-[Toulouse] Zénith Toulouse Métropole: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15503:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchText (/home/runner/work/concerts/concerts/index.js:71:15)
-    at async fetchZenith (/home/runner/work/concerts/concerts/index.js:544:16)
-    at async Promise.all (index 6)
     at async /home/runner/work/concerts/concerts/index.js:973:21
 
 [Rennes] Concerts-Metal.com (archive): Error: HTTP 429 for https://web.archive.org/web/20261228105022id_/https://bretagne.concerts-metal.com/ — body: <!doctype html>
